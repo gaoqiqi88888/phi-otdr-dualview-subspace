@@ -4,8 +4,8 @@
 - `v0.1.0`: initial packaged core implementation, with migration verification and manuscript-linked reference metrics. This is not a journal acceptance or final publication marker.
 - Use a new commit for each coherent change and record scientific consequences in `CHANGELOG.md`.
 - Never move an existing version tag to different code. If results or numerical conventions change, create a new version and retain the prior version's receipts.
-- Record the tag and commit in the manuscript's code-availability statement at submission. Do not claim the code is publicly available while this repository remains private.
-- Before public release, choose a licence, review data/third-party rights and update citation metadata. A Git tag is not a permanent archival DOI; a later archive deposit can provide one.
+- Record the tag and commit in the manuscript's code-availability statement at submission. The repository is now public; the underlying private dataset is not included.
+- Before granting general open-source reuse rights, choose a licence and update citation metadata as needed. Public visibility alone is not an open-source licence. A Git tag is not a permanent archival DOI; a later archive deposit can provide one.
 
 Typical workflow:
 

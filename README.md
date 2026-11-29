@@ -2,6 +2,8 @@
 
 Core implementation accompanying the manuscript of the same title. Version 0.1.0 packages the final **log-STFT + reshape** method, its fixed experimental protocol and reference metrics. Publication status: manuscript in preparation; no publication DOI has been assigned here.
 
+The repository is public. [Download the verified v0.1.0 code as a ZIP](https://github.com/gaoqiqi88888/phi-otdr-dualview-subspace/archive/refs/tags/v0.1.0.zip), or clone this repository. CPU unit tests and reference-table checks run without the private dataset or pretrained weights; full signal inference requires both as described below.
+
 Each 4096-point trace becomes two 168 × 168 images. A shared, externally pretrained **DINOv2-S/14** encoder remains frozen. Class-specific PCA subspaces fit labelled support tokens; raw residual distances combine with 2:1 log-STFT/reshape weights. A separate calibrated reshape-token memory ranks unknown events. There are **zero target neural gradient updates**, but support fitting and labelled validation are still target-data adaptation.
 
 ## Scope of this release
@@ -84,4 +86,4 @@ These results use an existing six-class split. All 5,013 validation labels were 
 
 The implementation uses DINOv2 through `timm`, with PCA/subspace modelling informed by SubspaceAD. See [THIRD_PARTY.md](THIRD_PARTY.md) for the distinction between borrowed components and this task-specific adaptation. Cite the exact commit or version tag alongside the manuscript; [CITATION.cff](CITATION.cff) currently describes software, not a published journal article.
 
-Development changes belong on branches. Tags identify immutable snapshots; see [VERSIONING.md](docs/VERSIONING.md). This initial repository is private. No open-source licence has yet been selected for project-owned code; public redistribution/reuse terms must be settled before an open-source release. Third-party code and weights retain their own terms.
+Development changes belong on branches. Tags identify immutable snapshots; see [VERSIONING.md](docs/VERSIONING.md). The repository is publicly accessible for downloading and testing. No open-source licence has yet been selected for project-owned code; public visibility does not grant a general redistribution or reuse licence. Third-party code and weights retain their own terms.
