@@ -1,0 +1,31 @@
+{
+  "format_version": 1,
+  "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "data_sha256": {
+    "traces": "7db5c5e210f296e9554ed0bcd55c4dbb1416d94d1c0af12943ec034e4a55ec1e",
+    "labels": "735972ca66bb3d401e148d6286945349d94c79b914d4d366601260286420464d",
+    "split": "9e7a9a83ca65ffaec34f272b6ce0d035aeb159f73b19e5fa6c395373efda2f97"
+  },
+  "records": 11817,
+  "protocol_sha256": "908c2aa242f8fd053eb4651d2239e7a89f13d909243642b7b0d330426a2faa3f",
+  "files_sha256": {
+    "indices.npy": "a2f17b5f688950fc3e830c8cbd449e5cb7206e408d2a7bb6a9945dd2579cd431",
+    "log_stft.npy": "b85011480eb5099c5b960d8e0ad7672ad8c7f34d92ffd7a77fe0d40a503d34c1",
+    "reshape64.npy": "711dd3b4ceff34c45a46358e7efe79f2ef00183b3a197ba592bf03e597010736"
+  },
+  "environment": {
+    "python": "3.13.14",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0+cu128",
+      "numpy": "2.5.3",
+      "timm": "1.0.31",
+      "pandas": "3.0.5",
+      "scikit-learn": "1.9.1"
+    },
+    "cuda": "12.8",
+    "tf32_matmul": false,
+    "tf32_cudnn": true
+  }
+}

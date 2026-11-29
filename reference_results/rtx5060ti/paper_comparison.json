@@ -1,0 +1,148 @@
+{
+  "status": "PASS",
+  "row_counts": {
+    "closed": 200,
+    "open": 200,
+    "open_heldout": 1000
+  },
+  "own_summary_consistency": "PASS",
+  "raw_max_abs_delta": {
+    "closed": {
+      "macro_f1": 0.0016878204236648875,
+      "accuracy": 0.001595850787951325,
+      "balanced_accuracy": 0.001925160430035655
+    },
+    "open": {
+      "auroc": 0.002043737866106121,
+      "aupr": 0.0015380508618818567,
+      "fpr95": 0.005002526162391607,
+      "oscr": 0.0014614851428250697,
+      "oscr_threshold_order": 0.0014614851428250697,
+      "known_macro_f1": 0.0011498872495329104
+    },
+    "open_heldout": {
+      "auroc": 0.0060386766472152464,
+      "aupr": 0.005158314681872667,
+      "fpr95": 0.01116358952340063,
+      "oscr": 0.004249541905792853,
+      "oscr_threshold_order": 0.004249541905792853,
+      "known_macro_f1": 0.002133730632698616
+    }
+  },
+  "raw_mean_abs_delta": {
+    "closed": {
+      "macro_f1": 0.000285594103001173,
+      "accuracy": 0.00017554358667464686,
+      "balanced_accuracy": 0.00027664913143025493
+    },
+    "open": {
+      "auroc": 0.00038464993225773237,
+      "aupr": 0.0004160250472381688,
+      "fpr95": 0.0009277557467091072,
+      "oscr": 0.0003087457307291386,
+      "oscr_threshold_order": 0.0003087457307291386,
+      "known_macro_f1": 0.00021647723970065925
+    },
+    "open_heldout": {
+      "auroc": 0.0006385874638065979,
+      "aupr": 0.0008748903807282273,
+      "fpr95": 0.0016090885606008848,
+      "oscr": 0.0005077161231244183,
+      "oscr_threshold_order": 0.0005077161231244183,
+      "known_macro_f1": 0.00024862555466875
+    }
+  },
+  "test_K16": [
+    {
+      "table": "closed",
+      "split": "test",
+      "shot": 16,
+      "metric": "macro_f1_mean",
+      "reference": 0.934263427773859,
+      "reproduced": 0.9343510354467222,
+      "delta": 8.760767286319915e-05
+    },
+    {
+      "table": "closed",
+      "split": "test",
+      "shot": 16,
+      "metric": "macro_f1_sd",
+      "reference": 0.0112097327130401,
+      "reproduced": 0.0111883658890981,
+      "delta": -2.136682394199979e-05
+    },
+    {
+      "table": "closed",
+      "split": "test",
+      "shot": 16,
+      "metric": "accuracy_mean",
+      "reference": 0.9511270696189904,
+      "reproduced": 0.9511669658886894,
+      "delta": 3.98962696990246e-05
+    },
+    {
+      "table": "closed",
+      "split": "test",
+      "shot": 16,
+      "metric": "balanced_accuracy_mean",
+      "reference": 0.94022235401812,
+      "reproduced": 0.9403380949387008,
+      "delta": 0.00011574092058075358
+    },
+    {
+      "table": "open",
+      "split": "test",
+      "shot": 16,
+      "metric": "auroc_mean",
+      "reference": 0.9192350328890984,
+      "reproduced": 0.9192358314213208,
+      "delta": 7.985322224568492e-07
+    },
+    {
+      "table": "open",
+      "split": "test",
+      "shot": 16,
+      "metric": "auroc_sd",
+      "reference": 0.0076288963594085,
+      "reproduced": 0.0076250286728317,
+      "delta": -3.8676865768000335e-06
+    },
+    {
+      "table": "open",
+      "split": "test",
+      "shot": 16,
+      "metric": "aupr_mean",
+      "reference": 0.5347689697320995,
+      "reproduced": 0.5347366534573937,
+      "delta": -3.231627470579035e-05
+    },
+    {
+      "table": "open",
+      "split": "test",
+      "shot": 16,
+      "metric": "fpr95_mean",
+      "reference": 0.230575171748081,
+      "reproduced": 0.2305687537307382,
+      "delta": -6.418017342801896e-06
+    },
+    {
+      "table": "open",
+      "split": "test",
+      "shot": 16,
+      "metric": "oscr_mean",
+      "reference": 0.8864764339803886,
+      "reproduced": 0.8864948630968748,
+      "delta": 1.842911648619605e-05
+    },
+    {
+      "table": "open",
+      "split": "test",
+      "shot": 16,
+      "metric": "known_macro_f1_mean",
+      "reference": 0.950235910906468,
+      "reproduced": 0.9502930134998044,
+      "delta": 5.710259333646661e-05
+    }
+  ],
+  "environment_note": "Reproduced on Python 3.13.14, torch 2.11.0+cu128, RTX 5060 Ti; reference used Python 3.14.6, torch 2.12.1+cu132, RTX 4090."
+}
