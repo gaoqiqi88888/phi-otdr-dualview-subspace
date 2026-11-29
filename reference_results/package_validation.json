@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "editable_install": "Passed in local virtual environment reusing existing scientific packages.",
+  "unit_tests": 4,
+  "cli_evaluate_records": 5013,
+  "cli_evaluate_seed": 0,
+  "cli_evaluate_K": 16,
+  "cli_fit_and_predict_records": 24,
+  "cli_prediction_disagreements": 0,
+  "cli_prediction_errors": {
+    "class_scores": 5.960464477539063e-08,
+    "memory_class_scores": 0.0,
+    "unknown_score": 0.0
+  },
+  "final_code_sha256": {
+    "src/otdr_dualview/cli.py": "9eb81cdbc17b5aba49b3fc1adc4590341c28e390a4fcf68124862a0b1837e3de",
+    "src/otdr_dualview/data.py": "6b7be34c410c2b61525cf94b9f96ae03b5d4ba126e1bf6b0d8e58402db89612a",
+    "src/otdr_dualview/encoder.py": "ccf14c18ef9d49de7b6a1b16085172801ef82eeb54deb480c0cc95f317fb1486",
+    "src/otdr_dualview/metrics.py": "16f93f69d5e82335aabdf1d68a311369c15a03c00288dd3f120bb6c153c47743",
+    "src/otdr_dualview/model.py": "fe481980cd9bd392b0ad68cd7a7b1c69f1b820cc7c2927d61540ad76f18d6560",
+    "src/otdr_dualview/views.py": "a7c4a2eaadf3cc0f574e481f6f2dc0858991a3a4947aa332b3f78aacf89ca6e6",
+    "src/otdr_dualview/__init__.py": "ff4edf58e5689981d07f6dade495143703a73295130cb24d8da45249396126e7"
+  },
+  "post_migration_change": "CLI extraction metadata now uses the already UTF-8-decoded config. Numerical modules unchanged; installed evaluate/fit/predict commands and unit tests passed afterwards.",
+  "full_extract_rerun": false,
+  "cache_fixture": "Existing archived features, not freshly extracted full dataset.",
+  "scope": "Core release, not a reimplementation of every baseline and paper ablation."
+}

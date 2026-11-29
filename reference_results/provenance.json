@@ -1,0 +1,33 @@
+{
+  "source_code": [
+    {
+      "file": "run_screen.py",
+      "sha256": "2c93a3fb80152c4e7010e63a9ad99aecb500b1443b7633596788abbc8127b6dd"
+    },
+    {
+      "file": "formal_common.py",
+      "sha256": "3d6b28dea2515a32d75687d64a8ecd2fed7fb922c62e500ae608cab99e49893a"
+    },
+    {
+      "file": "reference_inference.py",
+      "sha256": "f34b651c030132ac538302ea6af74910d7edfdb5d65fb981b76f26ac52bfe5d3"
+    },
+    {
+      "file": "evaluate_dual.py",
+      "sha256": "9921201fa39948997ad426203e9d34fa5226c8fbc581e8bdc737d5d1068ce221"
+    }
+  ],
+  "manuscript": {
+    "name": "Gradient-Free Few-Shot Φ-OTDR Event Recognition via Dual-View Subspace Modelling.docx",
+    "sha256": "951c23ab0615577202186e3490668269f8cb5be4ce6e71727523f9eccc4eb0b0"
+  },
+  "exported_results_sha256": {
+    "closed_raw.csv": "e866df2f0b41fc193e0813d9b56c28720a1dc5c111ff43749bef325e489e8ab9",
+    "closed_summary.csv": "a433c24abbc1d44a2eda18ba1e6e6138e30c39594e5bd8b02f32b962ad787102",
+    "five_baselines_summary.csv": "c8ddbd4e0fa7f48bee9331305655bb6c71f57ff7f7db5c116cb7cb33138fb990",
+    "open_heldout_raw.csv": "ae71d6b2cf50eb4a5978d5e68a806531c498762b34da5a0e870f491b9bd76e7f",
+    "open_raw.csv": "e3078fc6e44916b9dbd069f686f393821200e31a535f481b2e1d100c78298c89",
+    "open_summary.csv": "99ae19c73f193d3e770b2562e0846cc23e925d2437b8fc38cec6ee928c14c2a3"
+  },
+  "note": "Results are exported from the archived real experiments, not newly rerun full experiments."
+}

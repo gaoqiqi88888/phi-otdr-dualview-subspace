@@ -1,0 +1,6 @@
+{
+  "traces": "../data/traces.npy",
+  "labels": "../data/labels.npy",
+  "split": "../data/fair_split_indices.npz",
+  "protocol": "paper_protocol.json"
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Cite the manuscript and the exact code version used. This software record does not assert journal publication."
+type: software
+title: "Gradient-Free Few-Shot Φ-OTDR Event Recognition via Dual-View Subspace Modelling"
+version: 0.1.0
+authors:
+  - family-names: Gao
+    given-names: Qiqi
+    orcid: "https://orcid.org/0009-0004-4256-7424"
+  - family-names: Qian
+    given-names: Xinlei
+  - family-names: Wang
+    given-names: Rong
+  - family-names: Xiao
+    given-names: Ying
+repository-code: "https://github.com/gaoqiqi88888/phi-otdr-dualview-subspace"
+keywords:
+  - Phi-OTDR
+  - distributed acoustic sensing
+  - few-shot recognition
+  - DINOv2
+  - subspace modelling
